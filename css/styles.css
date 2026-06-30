@@ -1,0 +1,121 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap");
+.blackgrid_typography {
+  font-family: "Orbitron";
+  font-style: normal;
+  color: #FFE88A;
+}
+
+.blackgrid_typography_subtitle {
+  font-family: "Orbitron";
+  font-style: normal;
+  color: #FFE88A;
+  font-size: 1.75rem;
+}
+
+@media (min-width: 481px) and (max-width: 1024px) {
+  .blackgrid_typography_subtitle {
+    font-size: 1.375rem;
+  }
+}
+@media (max-width: 480px) {
+  .blackgrid_typography_subtitle {
+    font-size: 1rem;
+  }
+}
+.dark_blackgrid_typography {
+  font-family: "Orbitron";
+  font-style: normal;
+  color: #050505;
+}
+
+.light_blackgrid_typography {
+  font-family: "Orbitron";
+  font-style: normal;
+  color: #F8F8F8;
+}
+
+.p_typography {
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: normal;
+  color: #B8B8B8;
+  font-size: 1rem;
+}
+
+@media (min-width: 481px) and (max-width: 1024px) {
+  .p_typography {
+    font-size: 0.9rem;
+  }
+}
+@media (max-width: 480px) {
+  .p_typography {
+    font-size: 0.75rem;
+  }
+}
+.footer_typography {
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: normal;
+  color: #B8B8B8;
+  margin: 0px;
+}
+
+.navbar-brand:hover {
+  color: #FFE88A !important;
+}
+
+.text-justify {
+  text-align: justify;
+}
+
+.blackgrid_navbar {
+  background-color: #111111 !important;
+}
+
+.blackgrid_navbar_link {
+  color: #FFF4C2 !important;
+}
+
+.blackgrid_navbar_link:hover {
+  color: #F5C542 !important;
+}
+
+.active_blackgrid_navbar_link {
+  color: #FFE88A !important;
+}
+
+.dropdown-menu {
+  background-color: #111111 !important;
+}
+
+.dropdown-item:hover {
+  background-color: #050505 !important;
+  color: #F5C542 !important;
+}
+
+.card {
+  --bs-card-border-color: transparent;
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 60%;
+  }
+  .p_typography {
+    font-size: 0.75rem;
+  }
+}
+@media (min-width: 481px) and (max-width: 1024px) {
+  .card {
+    width: 80%;
+  }
+  .p_typography {
+    font-size: 0.9rem;
+  }
+}
+.main_content {
+  background-image: url("../src/background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: repeat;
+}
+
+/*# sourceMappingURL=styles.css.map */

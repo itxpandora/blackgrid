@@ -1,4 +1,4 @@
-//Comando para activar SASS: sass --watch '.\Proyecto Final\scss\main.scss' '.\Proyecto Final\css\styles.css'
+//Comando para activar SASS: sass --watch '.\scss\main.scss' '.\css\styles.css'
 
 //BASE
 @use "./partials/base/reset";
@@ -10,5 +10,16 @@
 
 //LAYOUT
 @use "./partials/layout/index";
+@use "./partials/layout/servicios";
 
 
+//--------------
+
+body {
+    margin: 0;
+    background-image: url("../src/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}

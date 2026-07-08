@@ -1,0 +1,40 @@
+.grid-servicios{
+    height: 48vh;
+    border: 1px solid #111111; //esto se borra, es un marco visual temporal
+    margin: 5% 15% 15% 15%;
+    display: grid;
+    justify-content: center;
+    align-items: stretch;
+    grid-template-columns: repeat(6, 1fr);
+
+    grid-template-areas:
+        "serv1 serv1 serv2 serv2 serv3 serv3"
+        "serv4 serv4 serv4 serv5 serv5 serv5"
+}
+
+.servicio{
+    width: 300px;
+    height: 200px;
+    color: rgba(0, 0, 0, 0.555);
+}
+
+.serv1{ 
+    grid-area: serv1; 
+    padding: 5%;
+} 
+.serv2{ 
+    grid-area: serv2; 
+    padding: 5%;
+} 
+.serv3{ 
+    grid-area: serv3;
+    padding: 5%; 
+} 
+.serv4{ 
+    grid-area: serv4;
+    padding: 5%; 
+} 
+.serv5{ 
+    grid-area: serv5;
+    padding: 5%; 
+}

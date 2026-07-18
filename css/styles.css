@@ -111,6 +111,24 @@
     font-size: 0.9rem;
   }
 }
+.yellow_button {
+  color: #050505;
+  background-color: #F5C542;
+  border: 1px solid #FFE88A;
+}
+
+.yellow_button:hover {
+  color: #050505;
+  background-color: #E8B923;
+  border: 1px solid #F5C542;
+}
+
+.yellow_button:active {
+  color: #050505;
+  background-color: #E8B923;
+  border: 1px solid #F5C542;
+}
+
 .grid-servicios {
   height: 48vh;
   border: 1px solid #111111;
@@ -119,7 +137,7 @@
   justify-content: center;
   align-items: stretch;
   grid-template-columns: repeat(6, 1fr);
-  grid-template-areas: "serv1 serv1 serv2 serv2 serv3 serv3" "serv4 serv4 serv4 serv5 serv5 serv5";
+  grid-template-areas: "serv1 serv1 serv2 serv2 serv3 serv3" "serv4 serv4 serv4 serv5 serv5 serv5" "btn_serv btn_serv btn_serv btn_serv btn_serv btn_serv";
 }
 
 .servicio {
@@ -150,6 +168,11 @@
 
 .serv5 {
   grid-area: serv5;
+  padding: 5%;
+}
+
+.btn_serv {
+  grid-area: btn_serv;
   padding: 5%;
 }
 

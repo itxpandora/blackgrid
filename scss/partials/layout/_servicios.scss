@@ -10,6 +10,7 @@
     grid-template-areas:
         "serv1 serv1 serv2 serv2 serv3 serv3"
         "serv4 serv4 serv4 serv5 serv5 serv5"
+        "btn_serv btn_serv btn_serv btn_serv btn_serv btn_serv"
 }
 
 .servicio{
@@ -37,4 +38,8 @@
 .serv5{ 
     grid-area: serv5;
     padding: 5%; 
+}
+.btn_serv{ 
+    grid-area: btn_serv;
+    padding: 5%;
 }

@@ -1,0 +1,19 @@
+@use "../utilities/variables";
+
+.yellow_button{
+    color: variables.$bg-primary;
+    background-color: variables.$color-primary;
+    border: 1px solid variables.$color-primary-light;
+}
+
+.yellow_button:hover{
+    color: variables.$bg-primary;
+    background-color: variables.$color-primary-dark;
+    border: 1px solid variables.$color-primary;
+}
+
+.yellow_button:active{
+    color: variables.$bg-primary;
+    background-color: variables.$color-primary-dark;
+    border: 1px solid variables.$color-primary;
+}

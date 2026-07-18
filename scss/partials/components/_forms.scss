@@ -1,0 +1,14 @@
+@use "../utilities/variables";
+
+.form-control {
+    color: variables.$bg-primary;
+    background-color: variables.$text-glow;
+    border: solid variables.$color-primary;
+}
+
+.form-control:focus {
+    color: variables.$bg-primary;
+    background-color: variables.$text-glow;
+    border-color: variables.$color-primary;
+    box-shadow: 0 0 0 0.1rem variables.$color-primary;
+}

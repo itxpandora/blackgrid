@@ -1,4 +1,4 @@
-//Comando para activar SASS: sass --watch '.\scss\main.scss' '.\css\styles.css'
+//sass --watch '.\scss\main.scss' '.\css\styles.css'
 
 //BASE
 @use "./partials/base/reset";
@@ -8,11 +8,14 @@
 @use "./partials/components/navbar";
 @use "./partials/components/cards";
 @use "./partials/components/buttons";
+@use "./partials/components/forms";
 
 //LAYOUT
 @use "./partials/layout/index";
 @use "./partials/layout/servicios";
 @use "./partials/layout/contacto";
+@use "./partials/layout/tecnologias";
+@use "./partials/layout/sobre_nosotros";
 
 
 //--------------

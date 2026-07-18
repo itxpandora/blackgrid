@@ -129,6 +129,19 @@
   border: 1px solid #F5C542;
 }
 
+.form-control {
+  color: #050505;
+  background-color: #FFF4C2;
+  border: solid #F5C542;
+}
+
+.form-control:focus {
+  color: #050505;
+  background-color: #FFF4C2;
+  border-color: #F5C542;
+  box-shadow: 0 0 0 0.1rem #F5C542;
+}
+
 .grid-servicios {
   height: 48vh;
   margin: 5% 15% 15% 15%;
@@ -190,6 +203,29 @@
 
 .contacto_info {
   grid-area: contacto_info;
+  padding: 5%;
+}
+
+.grid_servicios {
+  height: 48vh;
+  margin: 5% 15% 15% 15%;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-areas: "tecn1 tecn1 tecn2 tecn2 tecn3 tecn3" "tecn1 tecn1 tecn2 tecn2 tecn3 tecn3";
+}
+
+.tecn1 {
+  grid-area: tecn1;
+  padding: 5%;
+}
+
+.tecn2 {
+  grid-area: tecn2;
+  padding: 5%;
+}
+
+.tecn3 {
+  grid-area: tecn3;
   padding: 5%;
 }
 

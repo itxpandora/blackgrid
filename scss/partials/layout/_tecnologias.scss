@@ -1,0 +1,25 @@
+@use "../utilities/variables";
+
+.grid_servicios{
+    height: 48vh;
+    margin: 5% 15% 15% 15%;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+
+    grid-template-areas:
+        "tecn1 tecn1 tecn2 tecn2 tecn3 tecn3"
+        "tecn1 tecn1 tecn2 tecn2 tecn3 tecn3"
+}
+
+.tecn1{
+    grid-area: tecn1; 
+    padding: 5%;
+}
+.tecn2{
+    grid-area: tecn2; 
+    padding: 5%;
+}
+.tecn3{
+    grid-area: tecn3; 
+    padding: 5%;
+}

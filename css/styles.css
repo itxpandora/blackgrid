@@ -131,7 +131,6 @@
 
 .grid-servicios {
   height: 48vh;
-  border: 1px solid #111111;
   margin: 5% 15% 15% 15%;
   display: grid;
   justify-content: center;
@@ -173,6 +172,24 @@
 
 .btn_serv {
   grid-area: btn_serv;
+  padding: 5%;
+}
+
+.grid_contacto {
+  height: 48vh;
+  margin: 5% 15% 15% 15%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas: "contacto_info contacto_info contacto_form contacto_form" "contacto_info contacto_info contacto_form contacto_form" "btn_contacto btn_contacto btn_contacto btn_contacto";
+}
+
+.contacto_form {
+  grid-area: contacto_form;
+  padding: 5%;
+}
+
+.contacto_info {
+  grid-area: contacto_info;
   padding: 5%;
 }
 

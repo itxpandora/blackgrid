@@ -229,6 +229,56 @@
   padding: 5%;
 }
 
+.about_us_img {
+  width: 55%;
+  height: auto;
+  display: flex;
+}
+
+.p_container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-left: 12.5%;
+  margin-right: 12.5%;
+}
+
+.about_us_grid {
+  height: 24vh;
+  margin: 5% 15% 15% 15%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas: "location_card_1 location_card_2 location_card_3 location_card_4" "location_card_1 location_card_2 location_card_3 location_card_4";
+}
+
+.location_card_1 {
+  grid-area: location_card_1;
+}
+
+.location_card_2 {
+  grid-area: location_card_2;
+  margin-left: 5%;
+}
+
+.location_card_3 {
+  grid-area: location_card_3;
+  margin-left: 5%;
+}
+
+.location_card_4 {
+  grid-area: location_card_4;
+  margin-left: 5%;
+}
+
+.location_card {
+  background-color: #111111;
+  border: solid 1px #FFE88A;
+  border-radius: 2px;
+  height: 95%;
+  padding: 5%;
+}
+
 body {
   margin: 0;
   background-image: url("../src/background.png");
@@ -236,6 +286,10 @@ body {
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: fixed;
+}
+
+a {
+  text-decoration: none;
 }
 
 /*# sourceMappingURL=styles.css.map */

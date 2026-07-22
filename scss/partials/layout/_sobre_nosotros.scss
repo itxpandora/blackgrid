@@ -1,1 +1,55 @@
 @use "../utilities/variables";
+
+.about_us_img{
+    width: 55%;
+    height: auto;
+    display: flex;
+
+}
+
+.p_container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 12.5%;
+    margin-right: 12.5%;
+}
+
+.about_us_grid{
+    height: 24vh;
+    margin: 5% 15% 15% 15%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    grid-template-areas:
+        "location_card_1 location_card_2 location_card_3 location_card_4"
+        "location_card_1 location_card_2 location_card_3 location_card_4"
+}
+
+.location_card_1 {
+    grid-area: location_card_1;
+}
+
+.location_card_2 {
+    grid-area: location_card_2;
+    margin-left: 5%;
+}
+
+.location_card_3 {
+    grid-area: location_card_3; 
+    margin-left: 5%;
+}
+
+.location_card_4 {
+    grid-area: location_card_4; 
+    margin-left: 5%;
+}
+
+.location_card{
+    background-color: variables.$bg-secondary;
+    border: solid 1px variables.$color-primary-light;
+    border-radius: 2px;
+    height: 95%;
+    padding: 5%;
+}
